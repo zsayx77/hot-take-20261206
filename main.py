@@ -7,8 +7,9 @@ Stdlib only.
 import os
 
 TAKE = (
-    "The engineer who merges an AI agent's code without reading it "
-    "has not delegated their job, they have resigned from it."
+    "The engineer who merges an AI agent's pull request without "
+    "reading the diff has not delegated their job, they have "
+    "resigned from it."
 )
 
 
